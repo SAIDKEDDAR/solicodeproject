@@ -17,6 +17,6 @@ function get_categories(){
     }
 
     $contenu_json = file_get_contents($fichier);
-    $categories =json_decode($contenu_json, true);
+    $categories = json_decode($contenu_json, true);
     return is_array($categories) ? $categories : [];
 }
